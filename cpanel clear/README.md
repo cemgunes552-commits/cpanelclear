@@ -37,7 +37,7 @@ Bu PowerShell scripti, verilen domain listesindeki cPanel hesaplarını (account
 
 2. Scripti çalıştırın:
    ```powershell
-   .\clean-cpanel-domains.ps1 -Server "SUNUCU_IP" -Port 8787 -Username "KULLANICI" -Password "PAROLA"
+   .\clean-cpanel-domains.ps1 -Server "SUNUCU_IP" -Port "SSH_Port" -Username "KULLANICI" -Password "PAROLA"
    ```
 
    Ya da script içindeki varsayılan değerleri düzenleyip direkt çalıştırın:
